@@ -19,3 +19,4 @@ print("Binary representation of", a, "is:", bin(a))
 Binary representation of 16 is: 0b10000
 ```
 ## Result
+Thus, the program to convert a number into binary was executed successfully.
